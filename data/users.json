@@ -8,16 +8,17 @@
     "languageCode": "id",
     "createdAt": "2026-11-27T07:10:04.970Z",
     "firstStartedAt": "2026-11-27T07:10:04.970Z",
-    "lastSeenAt": "2026-11-27T07:14:17.234Z",
+    "lastSeenAt": "2026-11-29T13:34:33.208Z",
     "phoneNumber": "6281578112607",
-    "updatedAt": "2026-11-27T07:14:17.234Z",
-    "senderDisabled": false,
-    "sessionArchived": false,
-    "senderStatus": "pairing",
+    "updatedAt": "2026-11-29T13:34:33.208Z",
+    "senderDisabled": true,
+    "sessionArchived": true,
+    "senderStatus": "banned",
     "channelJoined_0": true,
     "channelJoined_1": true,
     "channelJoined": true,
-    "channelJoinedAt": "2026-11-27T07:14:17.234Z"
+    "channelJoinedAt": "2026-11-27T07:14:17.234Z",
+    "senderArchiveUpdatedAt": "2026-11-29T13:34:31.452Z"
   },
   "8264870755": {
     "chatId": "8264870755",
