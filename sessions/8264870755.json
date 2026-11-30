@@ -1,6 +1,6 @@
 {
   "userId": "8264870755",
-  "savedAt": "2026-11-30T06:27:23.467Z",
+  "savedAt": "2026-11-30T06:28:15.696Z",
   "files": {
     "app-state-sync-key-AAAAABGr.json": "{\"keyData\":\"3VrJ+Leitu6XueXxZeJS61FApNR1lNhFk7S/4KwWUMo=\",\"fingerprint\":{\"rawId\":1229355854,\"currentIndex\":1,\"deviceIndexes\":[0,1]},\"timestamp\":\"1795851183898\"}",
     "app-state-sync-version-critical_block.json": "{\"version\":1,\"hash\":{\"type\":\"Buffer\",\"data\":\"YVbQFhEyZFIOflb3vEkTgaki8qcaft8xNzhmCyxZ2skYq98GPrVx9ZvvoICsWlPDZ7SP1JTRcHUWALLwwovi2U7LDgRMvnEduaKkLR6i/K8v40az+Ff+ZKLlzWuC/Q4AcX5+R16J0Ea9eI1FvUJGeEkN3zTMM8935mHvADzM2WA=\"},\"indexValueMap\":{\"FHgPWFor4dm6yFj/p7rWwKdJBhLEJc2+adGeIvObcaU=\":{\"valueMac\":{\"type\":\"Buffer\",\"data\":\"0FVUEtJ19cdqzk9GpUoAXCXzOSj7pIkzifVJiqqAVTo=\"}},\"OJ3LJbCmbvCy4dA0t3/7gCxwwJQCoBo1zapEDqbcHPo=\":{\"valueMac\":{\"type\":\"Buffer\",\"data\":\"bxXF8VBU/l08rIdFnjlzcE4+h9or69mCU5/uUK/ArRw=\"}}}}",
