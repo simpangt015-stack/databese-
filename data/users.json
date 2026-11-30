@@ -39,5 +39,18 @@
     "channelJoined_1": true,
     "channelJoined": true,
     "channelJoinedAt": "2026-11-28T10:49:27.434Z"
+  },
+  "8844073834": {
+    "chatId": "8844073834",
+    "telegramId": "8844073834",
+    "firstName": "WOY LAH CIK",
+    "lastName": "Amba",
+    "username": "MAFZ_JR",
+    "languageCode": "id",
+    "createdAt": "2026-11-30T09:40:18.245Z",
+    "firstStartedAt": "2026-11-30T09:40:18.245Z",
+    "lastSeenAt": "2026-11-30T09:40:18.245Z",
+    "phoneNumber": "",
+    "updatedAt": "2026-11-30T09:40:18.245Z"
   }
 }
